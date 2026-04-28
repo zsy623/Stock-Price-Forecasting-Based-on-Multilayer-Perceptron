@@ -1,0 +1,106 @@
+defaults:
+  trainer:
+    epochs: 50
+    steps: 1
+    learning_rate: 0.001
+    alpha: 0.1
+    top_k: 5
+    initial_capital: 10000.0
+    seed: 12345678
+
+markets:
+  NASDAQ:
+    trainer: {}
+  NYSE:
+    trainer: {}
+  SP500:
+    trainer: {}
+
+models:
+  Linear:
+    trainer: {}
+    model: {}
+  LSTM:
+    trainer: {}
+    model:
+      hidden_dim: 64
+      num_layers: 2
+  RSR:
+    trainer: {}
+    model:
+      hidden_dim: 64
+      dropout: 0.0
+  STHAN_SR:
+    trainer: {}
+    model:
+      hidden_dim: 32
+  StockMixer:
+    trainer: {}
+    model:
+      scale: 3
+
+experiments:
+  NASDAQ: 
+    STHAN_SR:
+      trainer:
+        learning_rate: 0.0001
+    Linear:
+      trainer:
+        learning_rate: 0.001
+    LSTM:
+      trainer:
+        learning_rate: 0.001
+    RSR:
+      trainer:
+        learning_rate: 0.001
+    StockMixer:
+        trainer:
+          learning_rate: 0.001
+
+  NYSE:
+    STHAN_SR:
+      trainer:
+        learning_rate: 0.0001
+    Linear:
+      trainer:
+        learning_rate: 0.001
+    LSTM:
+      trainer:
+        learning_rate: 0.001
+    RSR:
+      trainer:
+        learning_rate: 0.001
+    StockMixer:
+        trainer:
+          learning_rate: 0.001
+
+  SP500: 
+    STHAN_SR:
+      trainer:
+        learning_rate: 0.0001
+    Linear:
+      trainer:
+        learning_rate: 0.001
+    LSTM:
+      trainer:
+        learning_rate: 0.001
+    RSR:
+      trainer:
+        learning_rate: 0.001
+    StockMixer:
+        trainer:
+          learning_rate: 0.001
+
+# Example:
+# experiments:
+#   NASDAQ:
+#     StockMixer:
+#       trainer:
+#         learning_rate: 0.0005
+#         alpha: 0.1
+#   NYSE:
+#     RSR:
+#       trainer:
+#         epochs: 50
+#       model:
+#         dropout: 0.1

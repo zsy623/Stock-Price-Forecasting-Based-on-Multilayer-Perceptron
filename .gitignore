@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pkl
+*.npy
+dataset/
+logs/
+result/
+.codex/
+*.png
+*.csv
